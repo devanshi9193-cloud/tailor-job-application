@@ -1,0 +1,19 @@
+{
+  "name": "Alex Rivera",
+  "phone": "+1 555 010 0199",
+  "links": [
+    {"label": "Portfolio", "url": "https://example.com"},
+    {"label": "LinkedIn", "url": "https://www.linkedin.com/in/example"}
+  ],
+  "home_city": "Austin",
+  "no_relocation_line_for": ["Austin", "Round Rock", "Remote"],
+  "open_to_relocate": true,
+  "experience_line": "I have 3 years of frontend development experience, and I currently work as a Frontend Developer at Example Commerce Inc.",
+  "sign_off": "Warm regards,",
+  "greeting": "Dear Hiring Team,",
+  "resume_filename": "Alex_Rivera_Resume.pdf",
+  "paper": "Letter",
+  "extra_facts": [
+    "Built two iOS apps as personal projects. Mention them for mobile roles."
+  ]
+}

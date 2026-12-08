@@ -1,0 +1,14 @@
+{
+  "name": "devanshi-job-tools",
+  "description": "Job application tools for Claude: tailor your resume to a job post and draft the application email in Gmail.",
+  "owner": {
+    "name": "Devanshi Sharma"
+  },
+  "plugins": [
+    {
+      "name": "tailor-job-application",
+      "source": "./plugins/tailor-job-application",
+      "description": "Paste a job description: get a tailored resume PDF, a short application email, and a Gmail draft with the resume attached."
+    }
+  ]
+}

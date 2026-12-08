@@ -1,0 +1,54 @@
+{
+  "name": "Alex Rivera",
+  "title": "Frontend Developer",
+  "contact": [
+    {"text": "alex.rivera@example.com", "url": "mailto:alex.rivera@example.com"},
+    {"text": "+1 555 010 0199"},
+    {"text": "Austin, TX"},
+    {"text": "LinkedIn", "url": "https://www.linkedin.com/in/example"},
+    {"text": "GitHub", "url": "https://github.com/example"}
+  ],
+  "summary": "Frontend developer with 3 years of experience building fast, accessible web apps in React and TypeScript. Shipped a checkout redesign that lifted conversion and maintains a shared component library used by four product teams.",
+  "skills": [
+    {"category": "Languages & Frameworks", "items": ["TypeScript", "JavaScript", "React", "Next.js", "HTML", "CSS"]},
+    {"category": "Practices", "items": ["Accessibility (WCAG)", "Performance Optimization", "Component Libraries", "Unit Testing"]},
+    {"category": "Tools", "items": ["Git", "Jest", "Storybook", "Figma", "Jira"]}
+  ],
+  "experience": [
+    {
+      "company": "Example Commerce Inc.",
+      "role": "Frontend Developer",
+      "dates": "03/2023 – Present",
+      "location": "Austin, TX",
+      "bullets": [
+        "Rebuilt the checkout flow in React and TypeScript, raising mobile conversion by 12% and cutting page weight by 40%",
+        "Created and maintain a Storybook component library used by 4 product teams, reducing duplicate UI code"
+      ]
+    },
+    {
+      "company": "Sample Studio",
+      "role": "Junior Web Developer",
+      "dates": "06/2021 – 02/2023",
+      "location": "Remote",
+      "bullets": [
+        "Built responsive marketing sites for 15+ small-business clients",
+        "Fixed accessibility issues across client sites to meet WCAG 2.1 AA"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Open-source date picker",
+      "subtitle": "React library, 300+ GitHub stars",
+      "url": "https://github.com/example/date-picker",
+      "bullets": ["Keyboard-accessible date picker with zero dependencies"]
+    }
+  ],
+  "certifications": [
+    {"name": "Web Accessibility Specialist", "issuer": "Example Certification Body", "date": "2024"}
+  ],
+  "education": [
+    {"school": "Example State University", "degree": "B.S. Computer Science", "dates": "2017 – 2021", "location": "Austin, TX"}
+  ],
+  "awards": []
+}

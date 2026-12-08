@@ -1,0 +1,12 @@
+{
+  "name": "tailor-job-application",
+  "version": "1.0.0",
+  "description": "Paste a job description: get a tailored resume PDF, a short application email in your own format, and a Gmail draft with the resume attached. Never invents skills, and never sends anything for you.",
+  "author": {
+    "name": "Devanshi Sharma"
+  },
+  "homepage": "https://github.com/devanshi9193-cloud/tailor-job-application",
+  "repository": "https://github.com/devanshi9193-cloud/tailor-job-application",
+  "license": "MIT",
+  "keywords": ["resume", "cv", "job-application", "cover-email", "gmail", "career"]
+}
